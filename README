@@ -1,0 +1,99 @@
+# GitHub Profile Upgrade — Step-by-Step Guide
+### For: github.com/MikBeckham
+
+---
+
+## Step 1 — Fix your display name (2 minutes)
+
+1. Go to: https://github.com/settings/profile
+2. In the **Name** field, change `Mike Beckham Job` → `Mike Beckham`
+3. Scroll down and click **Save profile**
+
+---
+
+## Step 2 — Add your bio (2 minutes)
+
+1. Still on https://github.com/settings/profile
+2. In the **Bio** field, paste this (under 160 characters): 
+
+```
+Frontend developer building futuristic web experiences | HTML · CSS · JS | Karachi 🇵🇰
+```
+
+3. Also add:
+   - **Location:** Karachi, Pakistan
+4. Click **Save profile**
+
+---
+
+## Step 3 — Create your profile README (5 minutes)
+
+This is the most impactful change — it shows a banner on your profile page.
+
+1. Go to: https://github.com/new
+2. Set repository name to exactly: `MikBeckham` (must match your username)
+3. Check **Public**
+4. Check **Add a README file**
+5. Click **Create repository**
+6. Open the README.md file and click the pencil (edit) icon
+7. Delete all existing content and paste the entire contents of **profile-README.md** (the file I created for you)
+8. Click **Commit changes**
+
+---
+
+## Step 4 — Add README to MB-JARVIS (5 minutes)
+
+1. Go to: https://github.com/MikBeckham/MB-JARVIS
+2. Click **Add file** → **Create new file**
+3. Name it: `README.md`
+4. Paste the entire contents of **MB-JARVIS-README.md** (the file I created for you)
+5. Click **Commit new file**
+
+---
+
+## Step 5 — Rename messy repositories (10 minutes)
+
+For each repo below, go to its Settings and rename it:
+
+| Current name | Rename to | Why |
+|---|---|---|
+| `hub` | `portfolio` or `web-hub` | Descriptive |
+| `jq-6-` | `jquery-demos` or `js-projects` | Readable |
+| `jsd` | `javascript-demos` | Clear |
+| `md` | `markdown-notes` or `projects` | Meaningful |
+
+**How to rename:** Go to the repo → Settings → Repository name → type new name → click **Rename**
+
+---
+
+## Step 6 — Add descriptions to all repos (5 minutes)
+
+For each repo, go to its main page and click the gear icon ⚙️ next to "About":
+
+| Repo | Suggested description |
+|---|---|
+| `MB-JARVIS` | Futuristic JARVIS-inspired web app with music player, voice recorder & audio visualizer |
+| `Jafer-Carpets` | Business website for Jafer Carpets — built with HTML & CSS |
+| `hub` | Personal web hub and project collection |
+
+---
+
+## Step 7 — Pin your best repos (2 minutes)
+
+1. Go to your profile: https://github.com/MikBeckham
+2. Click **Customize your pins**
+3. Select: `MB-JARVIS`, `Jafer-Carpets`, and your best 1-2 others
+4. Click **Save pins**
+
+---
+
+## Done! ✅
+
+After completing all steps, your profile will have:
+- A clean professional name
+- A strong bio with location
+- A custom profile README banner
+- Properly named and described repositories
+- Your best work pinned at the top
+
+**Total time: ~30 minutes**
